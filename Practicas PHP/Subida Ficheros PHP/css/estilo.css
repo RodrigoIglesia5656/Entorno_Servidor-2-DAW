@@ -1,0 +1,82 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    max-width: 600px;
+    margin: 20px auto;
+    padding: 30px;
+}
+
+h2 {
+    color: #333;
+    text-align: center;
+}
+
+form {
+    background-color: #f9f9f9;
+    padding: 20px;
+    border-radius: 5px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+div {
+    margin-bottom: 15px;
+}
+
+label {
+    display: block;
+    margin-bottom: 5px;
+    color: #666;
+}
+
+input[type="text"],
+input[type="file"] {
+    width: 100%;
+    padding: 8px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+}
+
+input[type="submit"] {
+    background-color: #4CAF50;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+input[type="submit"]:hover {
+    background-color: #45a049;
+}
+
+.mensaje {
+    margin-bottom: 15px;
+    border-radius: 5px;
+    font-weight: bold;
+    padding: 10px;
+}
+
+.mensaje.exito {
+    color: #145a32;
+    border: 1px solid #28a745;
+    background: linear-gradient(to right, #28a74533, #d4721b33);
+}
+
+.mensaje.error {
+    color: #8b0000;
+    border: 1px solid #ff0000;
+    background: #ffe6e6;
+}
+
+.mensaje ul {
+    margin: 10px 0;
+    padding-left: 30px;
+}
+
+li {
+    padding: 8px;
+    margin-bottom: 6px;
+}
