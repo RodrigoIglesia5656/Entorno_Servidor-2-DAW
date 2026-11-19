@@ -1,0 +1,24 @@
+body {
+    font-family: sans-serif;
+    max-width: 600px;
+    margin: 20px auto;
+}
+
+label {
+    display: block;
+    margin-top: 12px;
+    font-weight: bold;
+}
+
+/* Las opciones de checkbox y radio van en línea y sin negrita */
+.opcion {
+    display: inline;
+    font-weight: normal;
+    margin-right: 10px;
+}
+
+.error {
+    display: block;
+    color: red;
+    font-size: 0.9em;
+}
