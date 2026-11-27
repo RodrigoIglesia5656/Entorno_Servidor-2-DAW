@@ -1,0 +1,47 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    padding: 20px;
+    max-width: 500px;
+}
+
+h1 {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+h1 .icono {
+    width: 40px;
+}
+
+.producto {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 10px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid #ddd;
+}
+
+.producto img {
+    width: 80px;
+    border-radius: 8px;
+}
+
+.producto .precio {
+    margin-left: auto;
+}
+
+.resumen {
+    width: 100%;
+    margin-top: 10px;
+}
+
+.resumen td:last-child {
+    text-align: right;
+}
+
+.resumen .total {
+    font-weight: bold;
+    font-size: 1.2em;
+}

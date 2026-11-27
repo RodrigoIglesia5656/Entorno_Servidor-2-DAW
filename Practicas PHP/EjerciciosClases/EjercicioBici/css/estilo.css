@@ -1,0 +1,81 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    max-width: 520px;
+    margin: 20px auto;
+    padding: 0 20px;
+}
+
+h1 {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: #1b7f5a;
+}
+
+h1 .icono {
+    width: 44px;
+}
+
+label {
+    display: block;
+    margin-top: 12px;
+    font-weight: bold;
+}
+
+/* Las opciones de checkbox y radio van en línea y sin negrita */
+.opcion {
+    display: inline-block;
+    font-weight: normal;
+    margin-right: 12px;
+}
+
+input[type="text"],
+input[type="date"],
+input[type="number"],
+select {
+    width: 100%;
+    padding: 6px;
+    box-sizing: border-box;
+}
+
+.botones {
+    margin-top: 18px;
+}
+
+.errores {
+    background: #fdecea;
+    border: 1px solid #e0a39d;
+    color: #a12a1f;
+    padding: 4px 12px;
+    border-radius: 6px;
+}
+
+.ticket {
+    border: 2px dashed #1b7f5a;
+    border-radius: 8px;
+    padding: 4px 16px 12px;
+}
+
+.ticket table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.ticket td {
+    padding: 6px 0;
+    border-bottom: 1px solid #ddd;
+}
+
+.ticket td:last-child {
+    text-align: right;
+    white-space: nowrap;
+}
+
+.ticket .total {
+    font-weight: bold;
+    font-size: 1.2em;
+}
+
+.ticket .total td {
+    border-bottom: none;
+}
